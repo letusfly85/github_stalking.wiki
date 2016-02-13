@@ -14,12 +14,14 @@
  
 ### related issues
 ---
-#aaa
-#bbb
+
+* aaa
+* bbb
  
 ### parent issue
 ---
-#aaa
+
+* aaa
  
 ### others
 ---
