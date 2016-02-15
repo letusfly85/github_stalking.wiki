@@ -1,3 +1,3 @@
 ```elixir
-table = :ets.new(:issue_history, [:id, : repo, :number, :title, :summary])
+table = :ets.new(:issue_history, [:id, :repo, :number, :title, :summary])
 ```
